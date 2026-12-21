@@ -1,5 +1,7 @@
 # Time capsule · Capsule temporelle
 
+![Time capsule](preview.jpg)
+
 **Write today. Open later.** · **Écris aujourd'hui. Ouvre plus tard.**
 
 👉 **https://lemrys-ai.github.io/capsule-temporelle/**
